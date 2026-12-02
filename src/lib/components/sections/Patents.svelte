@@ -14,19 +14,6 @@
 				{ label: 'Google Patents', url: 'https://patents.google.com/patent/US10454599B2/en' }
 			]
 		},
-		{
-			flag: '🇯🇵',
-			office: 'Japan Patent Office (特許庁)',
-			number: 'JP 7150002 B2',
-			titleKey: 'devSupport',
-			roleKey: 'inventor',
-			grantDateKey: 'jpGrant',
-			relevanceKey: 'devRelevance',
-			links: [
-				{ label: 'J-PlatPat', url: 'https://www.j-platpat.inpit.go.jp/c1801/PU/JP-2020-219816/10/ja' },
-				{ label: 'English translation', url: 'https://patents.google.com/patent/JP2022104700A/en' }
-			]
-		}
 	];
 </script>
 
